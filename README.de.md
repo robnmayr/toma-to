@@ -28,6 +28,12 @@ Es ist ein vollständiges Open-Hardware-Projekt: eigene Leiterplatte, 3D-druckba
 
 Die Oberflächentexte sind deutsch („Fokus“, „Pause“, „Timer einstellen“).
 
+<p align="center">
+  <img src="docs/images/photo-timer.png" alt="Timer einstellen" height="230">
+  <img src="docs/images/photo-focus.png" alt="Fokus-Modus" height="230">
+  <img src="docs/images/photo-in-hand.png" alt="TOMA-TO in der Hand, schlafend" height="230">
+</p>
+
 ## Hintergrund
 
 TOMA-TO entstand zwischen April und Juli 2025 im Kurs „Digital/Physical Prototyping“ des Masterstudiengangs Human Factors an der Hochschule Furtwangen. Die Aufgabe der Prototyping Challenge war, einen interaktiven Prototyp zum Thema **„Sonic UX - smarte Alltagshelfer mit interaktivem Sound“** zu entwickeln. Das Poster trägt das Datum 2. Juli 2025.
@@ -81,7 +87,7 @@ Dieselben Werte stehen in [`config.h`](firmware/toma-to_v3/config/config.h).
 
 ### Gehäuse (3D-Druck)
 
-Drucke jedes Teil einmal. Zum Zusammenbauen brauchst du Einschmelzmuttern und Schrauben. Die Farbe ist dir überlassen. Die STL-Dateien wurden mit Shapr3D erstellt.
+Drucke jedes Teil einmal (der Karabiner ist optional). Zum Zusammenbauen brauchst du Einschmelzmuttern und Schrauben. Im Gehäuse wurden Einschmelzmuttern in mehreren Größen verwendet. Die Farbe ist dir überlassen. Die STL-Dateien wurden mit Shapr3D erstellt.
 
 | Datei | Zweck |
 |---|---|
@@ -91,6 +97,7 @@ Drucke jedes Teil einmal. Zum Zusammenbauen brauchst du Einschmelzmuttern und Sc
 | [`speaker_holder.stl`](hardware/enclosure/speaker_holder.stl) | fixiert den Lautsprecher an seinem Platz |
 | [`encoder_shield.stl`](hardware/enclosure/encoder_shield.stl) | deckt die Fläche um den Drehgeber ab, damit es von hinten oder durch eine transparente Rückplatte ordentlicher aussieht (im Prototyp schwarz) |
 | [`back_plate_strap.stl`](hardware/enclosure/back_plate_strap.stl) | Rückplatte mit Schlitzen für ein Band, an dem sich ein Karabiner befestigen lässt |
+| [`carabiner.stl`](hardware/enclosure/carabiner.stl) | optionaler druckbarer Karabiner, um das Gerät am Band zu tragen |
 
 <p align="center">
   <img src="docs/images/wireframe.png" alt="Drahtmodell des Gehäuses" width="420">

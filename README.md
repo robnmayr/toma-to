@@ -28,6 +28,12 @@ It is a complete open hardware project: custom circuit board, 3D-printable enclo
 
 The interface text is German ("Fokus", "Pause", "Timer einstellen").
 
+<p align="center">
+  <img src="docs/images/photo-timer.png" alt="Setting the timer" height="230">
+  <img src="docs/images/photo-focus.png" alt="Focus mode" height="230">
+  <img src="docs/images/photo-in-hand.png" alt="TOMA-TO in a hand, sleeping" height="230">
+</p>
+
 ## Background
 
 TOMA-TO was created between April and July 2025 in the course "Digital/Physical Prototyping" of the master's programme Human Factors at Furtwangen University. The task of the Prototyping Challenge was to develop an interactive prototype on the topic **"Sonic UX - smart everyday helpers with interactive sound"**. The poster is dated 2 July 2025.
@@ -81,7 +87,7 @@ The same values are defined in [`config.h`](firmware/toma-to_v3/config/config.h)
 
 ### Enclosure (3D printing)
 
-Print every part once. Use heat-set inserts and screws to assemble it. The colour is up to you. The STL files were made with Shapr3D.
+Print every part once (the carabiner is optional). Use heat-set inserts and screws to assemble it. Several different sizes of heat-set inserts were used in the case. The colour is up to you. The STL files were made with Shapr3D.
 
 | File | Purpose |
 |---|---|
@@ -91,6 +97,7 @@ Print every part once. Use heat-set inserts and screws to assemble it. The colou
 | [`speaker_holder.stl`](hardware/enclosure/speaker_holder.stl) | fixes the speaker in its place |
 | [`encoder_shield.stl`](hardware/enclosure/encoder_shield.stl) | covers the area around the encoder, so it looks neat (black in the prototype) from behind or through a transparent back plate |
 | [`back_plate_strap.stl`](hardware/enclosure/back_plate_strap.stl) | back plate with slots for a strap, so you can attach a carabiner |
+| [`carabiner.stl`](hardware/enclosure/carabiner.stl) | optional printable carabiner for carrying the device on the strap |
 
 <p align="center">
   <img src="docs/images/wireframe.png" alt="Wireframe of the enclosure" width="420">
